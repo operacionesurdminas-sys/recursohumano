@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>URDM — Recurso Humano</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-page">
+<header class="section-header">
+  <a class="back" href="menu.html">‹ Menú</a>
+  <div>
+    <div class="brand-kicker">SISTEMA DE INFORMACIÓN</div>
+    <h1>RECURSO HUMANO</h1>
+    <p>NUMÉRICA • GENERACIÓN DE PLACA</p>
+  </div>
+</header>
+<main id="numericaModule">
+  <section class="filter-bar">
+    <label for="dependenciaFilter">DEPENDENCIA</label>
+    <select id="dependenciaFilter"><option value="">GENERAL</option></select>
+  </section>
+  <div id="numericCards" class="numeric-grid"></div>
+  <section class="module-actions">
+    <button id="previewBtn" class="btn primary">VISTA PREVIA</button>
+  </section>
+</main>
+</div>
+<div id="previewModal" class="modal" hidden>
+  <div class="modal-box">
+    <button id="previewClose" class="modal-close">×</button>
+    <canvas id="poster"></canvas>
+    <div class="preview-actions">
+      <button id="previewDownload" class="btn primary">⬇ DESCARGAR</button>
+      <button id="previewShare" class="btn">↗ COMPARTIR</button>
+      <button id="previewClose2" class="btn">✕ CERRAR</button>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+<script src="numerica.js"></script>
+</body></html>
