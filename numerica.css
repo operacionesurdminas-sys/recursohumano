@@ -1,0 +1,456 @@
+/* NUMÉRICA — MOBILE FIRST
+   Solo presentación. NO modifica la lógica de numerica.js. */
+
+.statusbar,
+.filterbar,
+.total-card,
+.card,
+.actions{
+  background:#fff;
+  border:1px solid #d4e0ea;
+  border-radius:11px;
+  box-shadow:0 4px 12px rgba(11,49,87,.045);
+}
+
+.statusbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:9px 11px;
+  font-size:9px;
+  margin-bottom:7px;
+  gap:8px;
+}
+
+.statusbar b{
+  color:#27734e;
+  font-size:9px;
+}
+
+.statusbar button{
+  border:0;
+  background:#eaf1f6;
+  color:#123f69;
+  width:32px;
+  height:32px;
+  border-radius:8px;
+  font-size:19px;
+}
+
+
+/* FILTRO */
+
+.filterbar{
+  padding:8px 10px;
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  margin-bottom:8px;
+}
+
+.filterbar label{
+  font-size:8px;
+  font-weight:800;
+  letter-spacing:1px;
+  color:#32659a;
+}
+
+.filterbar select{
+  height:34px;
+  border:1px solid #bdcedd;
+  border-radius:8px;
+  padding:0 9px;
+  color:#173d61;
+  background:#fff;
+  font-size:10px;
+}
+
+.filter-note{
+  font-size:8px;
+  color:#71879a;
+}
+
+
+/* TOTAL COMPACTO */
+
+.total-card{
+  width:100%;
+  max-width:390px;
+  min-height:64px;
+  padding:8px 11px;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  background:#0b3157;
+  color:#fff;
+  border-color:#0b3157;
+  margin:0 0 9px;
+}
+
+.total-icon{
+  width:42px;
+  height:42px;
+  border-radius:9px;
+  background:#fff;
+  display:grid;
+  place-items:center;
+  flex:0 0 42px;
+}
+
+.total-icon img{
+  width:27px;
+  height:27px;
+  object-fit:contain;
+}
+
+.total-card small{
+  display:block;
+  font-size:8px;
+  letter-spacing:.8px;
+  font-weight:800;
+}
+
+.total-card strong{
+  display:block;
+  font-size:29px;
+  line-height:1;
+}
+
+
+/* CARDS */
+
+.data-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:9px;
+}
+
+.card{
+  padding:11px;
+  min-width:0;
+}
+
+.card h3{
+  margin:0 0 8px;
+  color:#123f69;
+  font-size:11px;
+  border-bottom:1px solid #d7e1e9;
+  padding-bottom:7px;
+  line-height:1.2;
+}
+
+.row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:9px;
+  padding:7px 6px;
+  border-bottom:1px solid #e5ebef;
+  font-size:10px;
+  line-height:1.25;
+  min-height:34px;
+}
+
+.row span{
+  min-width:0;
+  overflow-wrap:anywhere;
+}
+
+.row strong{
+  color:#32659a;
+  font-size:13px;
+  flex:0 0 auto;
+}
+
+.rev-row{
+  border-radius:7px;
+  margin-bottom:6px;
+  border-bottom:0!important;
+  padding:8px 9px;
+  min-height:38px;
+}
+
+.rev-row.green{background:#e8f5ee}
+.rev-row.red{background:#fbeceb}
+.rev-row.gold{background:#fff6dd}
+
+.card.revista,
+.card.admin,
+.card.deps{
+  overflow:hidden;
+}
+
+.scroll{
+  max-height:200px;
+  overflow:auto;
+  padding-right:2px;
+}
+
+.scroll::-webkit-scrollbar{
+  width:5px;
+}
+
+.scroll::-webkit-scrollbar-thumb{
+  background:#bdcedd;
+  border-radius:8px;
+}
+
+
+/* TAREA NO OPERATIVA */
+
+.task{
+  background:#cf4444;
+  color:#fff;
+  border-color:#cf4444;
+  min-height:118px;
+  display:grid;
+  grid-template-columns:46px 1fr;
+  grid-template-rows:auto auto;
+  column-gap:9px;
+  align-items:center;
+  padding:10px 12px;
+}
+
+.task h3{
+  grid-column:1/-1;
+  color:#fff;
+  border-color:rgba(255,255,255,.28);
+  text-align:left;
+  width:100%;
+  margin-bottom:4px;
+}
+
+.task img{
+  width:34px;
+  height:34px;
+  object-fit:contain;
+  display:block;
+  margin:0;
+  filter:brightness(0) invert(1);
+}
+
+.task strong{
+  display:block;
+  font-size:38px;
+  line-height:1;
+}
+
+.task small{
+  grid-column:2;
+  font-weight:800;
+  font-size:8px;
+  margin-top:-6px;
+}
+
+
+/* EQUIPAMIENTO */
+
+.equipment{
+  border-color:#d2a52a;
+}
+
+.equipment-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:0;
+}
+
+.equipment-grid>div{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  padding:8px 3px;
+  min-width:0;
+  border-right:1px solid #dfe7ed;
+}
+
+.equipment-grid>div:last-child{
+  border-right:0;
+}
+
+.equipment-grid img{
+  width:31px;
+  height:31px;
+  object-fit:contain;
+}
+
+.equipment-grid strong{
+  font-size:21px;
+  color:#32659a;
+  line-height:1.05;
+}
+
+.equipment-grid small{
+  font-size:7px;
+  font-weight:800;
+  margin-top:2px;
+}
+
+
+/* ACCIONES */
+
+.actions{
+  margin-top:9px;
+  padding:9px;
+  display:grid;
+  grid-template-columns:1fr;
+  gap:7px;
+}
+
+
+/* MODAL */
+
+.modal[hidden]{
+  display:none;
+}
+
+.modal{
+  position:fixed;
+  inset:0;
+  z-index:100;
+}
+
+.modal-bg{
+  position:absolute;
+  inset:0;
+  background:rgba(3,18,32,.82);
+}
+
+.modal-box{
+  position:relative;
+  background:#fff;
+  width:96vw;
+  max-height:96vh;
+  margin:2vh auto;
+  border-radius:12px;
+  overflow:auto;
+}
+
+.modal-head{
+  padding:9px 11px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+}
+
+.modal-head small,
+.modal-head b{
+  display:block;
+}
+
+.modal-head small{
+  font-size:8px;
+  color:#32659a;
+}
+
+.modal-head b{
+  font-size:11px;
+  color:#123f69;
+}
+
+.close{
+  border:0;
+  background:#eaf1f6;
+  color:#123f69;
+  border-radius:8px;
+  width:32px;
+  height:32px;
+  font-size:22px;
+  flex:0 0 auto;
+}
+
+.preview-wrap{
+  padding:0 7px;
+}
+
+.preview-wrap canvas{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:6px;
+}
+
+.modal-actions{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:7px;
+  padding:9px;
+}
+
+
+/* TABLET / ESCRITORIO */
+
+@media(min-width:700px){
+
+  .filterbar{
+    flex-direction:row;
+    align-items:center;
+    gap:10px;
+  }
+
+  .filterbar select{
+    width:300px;
+  }
+
+  .data-grid{
+    grid-template-columns:1fr 1fr;
+    gap:10px;
+  }
+
+  .card.deps{
+    grid-column:1/-1;
+  }
+
+  /* Tarea y equipamiento comparten fila */
+  .card.task{
+    min-height:150px;
+  }
+
+  .card.equipment{
+    min-height:150px;
+  }
+
+  .actions{
+    grid-template-columns:repeat(3,1fr);
+  }
+
+  .modal-box{
+    width:min(1200px,94vw);
+  }
+
+  .modal-actions{
+    grid-template-columns:repeat(3,1fr);
+  }
+
+  .total-card{
+    max-width:360px;
+  }
+}
+
+
+/* MÓVIL */
+
+@media(max-width:699px){
+
+  .total-card{
+    max-width:100%;
+  }
+
+  .card h3{
+    font-size:11px;
+  }
+
+  .rev-row{
+    margin-bottom:7px;
+  }
+
+  .row{
+    font-size:10px;
+  }
+
+  .row strong{
+    font-size:13px;
+  }
+}

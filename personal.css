@@ -1,0 +1,34 @@
+/* MENÚ PERSONAL — MOBILE FIRST
+   Mismo lenguaje visual que MENÚ PRINCIPAL */
+
+.card-grid{
+  display:grid;
+  grid-template-columns:1fr;
+  gap:10px;
+}
+
+.module-card{
+  min-height:82px;
+}
+
+@media (min-width:700px){
+  .card-grid{
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+    gap:12px;
+  }
+
+  .module-card{
+    min-height:92px;
+  }
+}
+
+@media (min-width:1050px){
+  .card-grid{
+    grid-template-columns:repeat(3, minmax(0, 1fr));
+    gap:12px;
+  }
+
+  .module-card{
+    min-height:96px;
+  }
+}
